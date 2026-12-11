@@ -1,0 +1,12 @@
+*.sav
+*.dta
+*.csv
+*.rds
+*.RData
+*.pdf
+*.png
+.Rhistory
+.Rproj.user/
+.Renviron
+.DS_Store
+private_run/
